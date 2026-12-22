@@ -7,13 +7,20 @@ Good Morning...
 How are you?
 
 
-
-
-
 //Task 102
 Public void m2(){
 This is m2 method....
+
 }
 
 boolean status = false;
 int a= 10;
+
+Public int m1()
+{
+This is related to 101 jira task...
+
+}
+
+String name= "AshokIT";
+
